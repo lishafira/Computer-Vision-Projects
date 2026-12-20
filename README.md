@@ -42,15 +42,8 @@ A collection of CV projects using `mediapipe`, `cv2`, and `sounddevice` hehehe
 
    Keep `hand_landmarker.task` in the repository root or update the path inside the scripts :DDD
 
-## Usage
-Make sure a webcam is connected and not in use by another application:
-
-```bash
-python handtrack.py
-python object_rotator.py
-python rubik.py
-python synthesizer.py
-```
+## IMPORTANT
+Make sure a webcam is connected and not in use by another application (cause it wont working at all)
 
 ## NOTESSS
 
